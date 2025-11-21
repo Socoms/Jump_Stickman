@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Jump Stickman</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 메인 화면 -->
+  <div id="mainScreen" class="screen">
+    <div class="main-container">
+      <h1>Jump Stickman</h1>
+      <p class="resolution-notice">해상도 1920 x 1080에 맞춰 개발된게임입니다 해상도 설정을 권장합니다</p>
+      
+      <!-- 조작법 및 게임플레이 설명 -->
+      <div class="game-info">
+        <div class="info-section">
+          <h2>조작법</h2>
+          <ul class="controls-list">
+            <li><strong>← →</strong> : 좌우 이동</li>
+            <li><strong>스페이스바</strong> : 점프</li>
+            <li><strong>C</strong> : 웅크리기</li>
+            <li><strong>C + 스페이스바</strong> : 차징 점프</li>
+          </ul>
+        </div>
+        
+        <div class="info-section">
+          <h2>게임플레이</h2>
+          <ul class="gameplay-list">
+            <li>발판을 밟으며 별(★)을 수집하세요</li>
+            <li>차징 점프로 더 높이 점프 가능</li>
+            <li>스테이지가 올라갈수록 난이도 증가</li>
+          </ul>
+        </div>
+        
+        <div class="info-section">
+          <h2>장애물</h2>
+          <ul class="gameplay-list">
+            <li><strong>스테이지 1-2</strong>: 장애물 없음</li>
+            <li><strong>구름</strong>: 발판을 반투명하게 만들어 통과 가능하게 함</li>
+            <li><strong>밀어내기</strong>: 좌우 이동하며 밀어냄</li>
+            <li><strong>돌 던지기</strong>: 맞으면 스턴</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="button-group">
+        <button id="startButton" class="btn btn-primary">게임 시작</button>
+        <button id="settingsButton" class="btn btn-secondary">설정</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 설정 화면 -->
+  <div id="settingsScreen" class="screen hidden">
+    <div class="settings-container">
+      <h2>설정</h2>
+      <div class="settings-group">
+        <div class="setting-item">
+          <label for="bgMusicToggle">배경음악</label>
+          <label class="toggle-switch">
+            <input type="checkbox" id="bgMusicToggle" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+        <div class="setting-item">
+          <label for="sfxToggle">효과음</label>
+          <label class="toggle-switch">
+            <input type="checkbox" id="sfxToggle" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+      <button id="backButton" class="btn btn-secondary">뒤로가기</button>
+    </div>
+  </div>
+
+  <!-- 게임 화면 -->
+  <div id="gameScreen" class="screen hidden">
+    <canvas id="gameCanvas" width="1600" height="900"></canvas>
+  </div>
+
+  <script src="js/jump_stickman.js"></script>
+</body>
+</html>
